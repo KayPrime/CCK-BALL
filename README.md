@@ -27,7 +27,8 @@ The keyboard has **5 layers in total**. The additional layers are mainly used fo
 
 **Missing / Unassigned Keys**
 
-Some standard keyboard keys are not assigned in the factory default keymap, including: `[ ]`, `{ }`, `-`, `_`, `=`, and `+`.
+Some standard keyboard keys are not assigned in the factory default keymap, including:
+`[ ]`, `{ }`, `-`, `_`, `=`, and `+`.
 
 These keys are **not hidden on another layer**. If you need them, assign them to any preferred key position using **ZMK Studio**. See **Section 3 – ZMK Studio** below.
 
